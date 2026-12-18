@@ -2,9 +2,7 @@
 #include <string.h>
 #include "game.h"
 
-//needs to be replaced with #include "board.h" (arthur replace this with a file or function you have)
-#define MAX_WIDTH 30
-#define MAX_HEIGHT 30
+#include "board.h"
 
 // Owner: Adam
 // Reads and validates a number.
